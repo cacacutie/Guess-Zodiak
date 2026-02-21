@@ -52,10 +52,10 @@ Menutup proses input dan mengakhiri program.
 ## SS Output
 
 ### Percobaan 1
-![Percobaan 1](images/trial1.png)
+![Percobaan 1](trial1.png)
 
 ### Percobaan 2
-![Percobaan 2](images/trial2.png)
+![Percobaan 2](trial2.png)
 
 ### Percobaan 3
-![Percobaan 3](images/trial3.png)
+![Percobaan 3](trial3.png)
